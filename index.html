@@ -1,0 +1,85 @@
+<title>Nhà Cáo Bạc</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+  /* Layout: một cuốn sổ hộ khẩu màu hồng. Bìa sổ mở ra luật nhà, rồi tới trang chủ hộ và trang tra cứu. */
+  :root {
+    --bg: #ffeef3;
+    --bg-dot: #ffd6e3;
+    --paper: #fffafb;
+    --line: #f6b8cb;
+    --pink: #ffc7d8;
+    --red: #e4143c;
+    --red-deep: #a60c2b;
+    --ink: #4b1526;
+    --ink-soft: #85485c;
+    --silver: #d9d3dd;
+    --font-display: 'Baloo 2', 'Trebuchet MS', system-ui, sans-serif;
+    --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background-color: var(--bg);
+    background-image: radial-gradient(var(--bg-dot) 1.6px, transparent 1.7px);
+    background-size: 26px 26px;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding-block: 28px 72px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; }
+  button { font: inherit; cursor: pointer; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+  .btn {
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 26px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.1rem;
+    background: var(--red);
+    color: #fff;
+    box-shadow: 0 5px 0 var(--red-deep);
+    transition: transform .12s, box-shadow .12s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--red-deep); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--red-deep); }
+  .btn.ghost { background: var(--paper); color: var(--red-deep); box-shadow: 0 5px 0 var(--line); border: 2px solid var(--line); }
+  .btn.ghost:hover { box-shadow: 0 7px 0 var(--line); }
+
+  /* ---------- Bìa sổ ---------- */
+  #welcome { display: grid; justify-items: center; gap: 36px; padding-top: 6vh; }
+  .cover {
+    width: min(100%, 380px);
+    background: var(--red);
+    color: var(--pink);
+    border-radius: 14px 26px 26px 14px;
+    padding: 20px;
+    box-shadow: 10px 12px 0 var(--red-deep), inset 12px 0 0 rgba(0,0,0,.14);
+    position: relative;
+  }
+  .cover-inner {
+    border: 2px dashed rgba(255, 199, 216, .7);
+    border-radius: 8px 18px 18px 8px;
+    padding: 34px 22px 30px;
+    text-align: center;
+    display: grid;
+    gap: 14px;
+    justify-items: center;
+  }
+  .cover small { letter-spacing: .28em; font-weight: 600; font-size: .72rem; text-transform: uppercase; }
+  .cover h1 { color: #fff; font-size: clamp(2.3rem, 9vw, 3rem); font-weight: 800; }
+  .cover .emblem {
+    width: 128px; height: 128px; border-radius: 50%;
